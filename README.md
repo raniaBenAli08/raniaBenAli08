@@ -1,83 +1,105 @@
-# Hi, I'm Rania Ben Ali 👋
+# Rania Ben Ali
 
-### Cloud Computing & DevOps Engineering Student | ESPRIT
+### Cloud Computing Engineering Student | DevOps & Cloud Infrastructure
 
-Building and automating cloud infrastructure, containerized applications and CI/CD workflows.
+I’m a third-year engineering student at **ESPRIT**, specializing in Cloud Computing.
 
-Currently seeking a **6-month graduation internship (PFE)** in Cloud Computing or DevOps.
+My work focuses on the infrastructure and automation behind modern applications: setting up cloud environments, orchestrating containers and improving application delivery through CI/CD and GitOps.
 
-[LinkedIn](https://www.linkedin.com/in/rania-ben-ali-59887b23a/) · [GitHub](https://github.com/raniaBenAli08)
+I'm currently looking for a **6-month graduation internship (PFE) in Cloud Computing or DevOps for 2027**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rania-ben-ali-59887b23a/)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat&logo=github&logoColor=white)](https://github.com/raniaBenAli08)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:benalirania855@gmail.com)
 
 ---
 
-## About Me
+## What I Work On
 
-I'm a third-year engineering student at **ESPRIT**, specializing in Cloud Computing and based in Tunis, Tunisia.
+I enjoy working on the different layers that make an application deployable and manageable:
 
-My practical work and interests include:
+- **Cloud Infrastructure:** deploying and managing private cloud environments with OpenStack.
+- **Infrastructure Automation:** provisioning resources and configuring environments with Heat and Ansible.
+- **Container Platforms:** packaging applications with Docker and deploying them on Kubernetes.
+- **Continuous Delivery:** creating CI/CD workflows with Jenkins and GitHub Actions, and managing deployments through ArgoCD.
+- **Observability:** monitoring services and infrastructure using Prometheus, Grafana and centralized logging tools.
 
-- Building private cloud infrastructure with OpenStack.
-- Automating infrastructure provisioning with Heat and Ansible.
-- Deploying containerized applications with Docker and Kubernetes.
-- Implementing CI/CD pipelines and GitOps workflows.
-- Monitoring applications and infrastructure with Prometheus and Grafana.
+## Experience
 
-I'm continuously developing my skills in Cloud Infrastructure, DevOps Automation and Container Orchestration.
+### AppWeb Plus | DevOps Engineering Internship
+*Tunis, Tunisia · August 2026 – September 2026*
 
-## Professional Experience
+Worked on **HR Flow**, an HR management application, while contributing to its delivery and deployment workflow.
 
-### AppWeb Plus — DevOps Engineering Intern
-**August 2026 – September 2026 | Tunis, Tunisia**
+- Developed application features using React, TypeScript and Spring Boot.
+- Set up CI/CD stages for code analysis, Docker image creation and publication.
+- Worked on Kubernetes deployment with Helm and ArgoCD.
+- Integrated application monitoring and centralized log collection.
 
-- Contributed to the development of HR Flow, an HR management application.
-- Implemented a CI/CD pipeline covering code analysis, containerization and Docker image publication.
-- Worked on Kubernetes deployment using Helm and ArgoCD with a GitOps approach.
-- Contributed to application monitoring and centralized logging.
+**Environment:** Jenkins · SonarQube · Docker · Kubernetes · Helm · ArgoCD · Prometheus · Grafana · Filebeat · Elasticsearch · Kibana
 
-**Technologies:** React, TypeScript, Spring Boot, MySQL, Jenkins, SonarQube, Docker, Docker Hub, Kubernetes, Helm, ArgoCD, Prometheus, Grafana, Filebeat, Elasticsearch and Kibana.
+### DreamTek Consulting | Software Development Internship
+*June 2025 – August 2025*
 
-## Featured Projects
+Contributed to MonCongé, a leave management platform, from requirements analysis and UML modeling to implementation.
 
-### HyperCloud — Private Cloud Infrastructure
-**ESPRIT Integrated Project | 2025–2026**
+**Environment:** PHP · MySQL · Bootstrap · GitHub · Vercel
 
-- Deployed a multi-node OpenStack IaaS environment using Keystone, Nova, Neutron, Cinder and Heat.
+### Ooredoo Tunisia | Graduation Internship
+*2023 – 2024*
+
+Developed Club22, a platform for employee activities and leisure management, including reservations, authentication and administrative features.
+
+**Environment:** React · Node.js · Express.js · MySQL · Scrum
+
+## Selected Projects
+
+### HyperCloud — Private Cloud Environment
+*ESPRIT Integrated Project · 2025–2026*
+
+A multi-layer cloud platform combining infrastructure services, container orchestration and application deployment.
+
+- Set up a multi-node OpenStack IaaS environment using Keystone, Nova, Neutron and Cinder.
 - Used Heat templates for infrastructure provisioning.
-- Deployed a Kubernetes cluster with one master and two workers, automated with Ansible.
-- Developed TunisiaTour, a tourism SaaS application.
-- Worked on application containerization, CI/CD and monitoring with Prometheus and Grafana.
+- Automated a Kubernetes cluster with one master and two workers using Ansible.
+- Worked on TunisiaTour, a tourism SaaS application with AI recommendations, bookings and an artisan marketplace.
+- Containerized and deployed the application through a CI/CD workflow.
+- Integrated Prometheus and Grafana for monitoring.
 
-**Technologies:** OpenStack, Heat, Kubernetes, Ansible, Docker, Prometheus, Grafana, Spring Boot, Angular and MySQL.
+**Environment:** OpenStack · Heat · Kubernetes · Ansible · Docker · Prometheus · Grafana · Spring Boot · Angular · MySQL
 
-### AutoOps — DevOps Automation
-**Personal Project | Work in Progress**
+### AutoOps — DevOps Incident Automation
+*Personal Project · Work in Progress*
 
-- Developed a Node.js application with a health-check endpoint.
-- Containerized the application using Docker and Docker Compose.
-- Created a GitHub Actions workflow for automated builds.
-- Monitoring, incident classification and automated remediation are planned next steps.
+An ongoing project exploring how deployment incidents can be detected and handled automatically.
 
-**Technologies:** Node.js, Express, Docker, Docker Compose, GitHub Actions, Prometheus and Grafana.
+- Created a Node.js application with a health-check endpoint.
+- Containerized the application with Docker and Docker Compose.
+- Added a GitHub Actions workflow for automated builds.
+- Planned next: monitoring, incident classification and automated remediation.
 
-### HR Flow — CI/CD and GitOps
-**AppWeb Plus Internship Project**
+**Environment:** Node.js · Express · Docker · Docker Compose · GitHub Actions · Prometheus · Grafana
 
-- Worked on an HR management application using React, TypeScript and Spring Boot.
-- Implemented CI/CD and containerization workflows.
-- Deployed the application to Kubernetes using Helm and ArgoCD.
-- Worked with monitoring and centralized logging tools.
+## Technical Toolbox
 
-## Tech Stack
-
-| Area | Technologies |
+| Domain | Technologies |
 |---|---|
-| Cloud & Infrastructure | OpenStack, AWS, IaaS, PaaS, Heat |
-| Containers & Orchestration | Docker, Kubernetes, Helm |
-| Infrastructure Automation | Ansible |
-| CI/CD & GitOps | Jenkins, ArgoCD, GitHub Actions, Git |
-| Monitoring & Logging | Prometheus, Grafana, Filebeat, Elasticsearch, Kibana |
-| Development | Java, Spring Boot, JavaScript, TypeScript, Angular, React |
-| Databases | MySQL, PostgreSQL, MongoDB |
+| Cloud | OpenStack · AWS · IaaS · PaaS · Heat |
+| Containers | Docker · Kubernetes · Helm |
+| Automation | Ansible · Shell/Bash |
+| CI/CD & GitOps | Jenkins · ArgoCD · GitHub Actions · Git · SonarQube |
+| Monitoring & Logging | Prometheus · Grafana · Filebeat · Elasticsearch · Kibana |
+| Programming | Java · Python · JavaScript · TypeScript · PHP |
+| Frameworks | Spring Boot · React · Angular · Node.js · Symfony |
+| Databases | MySQL · PostgreSQL · MongoDB |
+
+## Education
+
+**ESPRIT — Engineering Degree in Cloud Computing**  
+2024 – 2027 · In progress
+
+**ISET Radès — Bachelor's Degree in Computer Science**  
+2021 – 2024 · Information Systems Development
 
 ## Certifications
 
@@ -85,23 +107,17 @@ I'm continuously developing my skills in Cloud Infrastructure, DevOps Automation
 - Hedera Certified Developer Associate (HCDA)
 - Hedera Business Foundation (HBF)
 
-## Education
-
-**ESPRIT — Engineering Degree, Cloud Computing**  
-2024–2027 | In progress
-
-**ISET Radès — Bachelor's Degree in Computer Science**  
-2021–2024 | Information Systems Development
-
 ## Languages
 
-- Arabic: Native
-- French: Fluent
-- English: Fluent
+- Arabic — Native
+- French — B2
+- English — B2
 
-## Contact
+---
 
-For Cloud and DevOps internship opportunities:
+### Get in Touch
 
-- LinkedIn: [Rania Ben Ali](https://www.linkedin.com/in/rania-ben-ali-59887b23a/)
-- GitHub: [raniaBenAli08](https://github.com/raniaBenAli08)
+I'm open to opportunities related to Cloud Infrastructure, DevOps and Automation.
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rania-ben-ali-59887b23a/)
+[![Email](https://img.shields.io/badge/Contact_me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:benalirania855@gmail.com)
