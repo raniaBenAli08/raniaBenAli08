@@ -80,18 +80,29 @@ An ongoing project exploring how deployment incidents can be detected and handle
 
 **Environment:** Node.js · Express · Docker · Docker Compose · GitHub Actions · Prometheus · Grafana
 
-## Technical Toolbox
 
-| Domain | Technologies |
-|---|---|
-| Cloud | OpenStack · AWS · IaaS · PaaS · Heat |
-| Containers | Docker · Kubernetes · Helm |
-| Automation | Ansible · Shell/Bash |
-| CI/CD & GitOps | Jenkins · ArgoCD · GitHub Actions · Git · SonarQube |
-| Monitoring & Logging | Prometheus · Grafana · Filebeat · Elasticsearch · Kibana |
-| Programming | Java · Python · JavaScript · TypeScript · PHP |
-| Frameworks | Spring Boot · React · Angular · Node.js · Symfony |
-| Databases | MySQL · PostgreSQL · MongoDB |
+## 🛠️ Technical Toolbox
+
+**Cloud & Infrastructure**
+
+![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat&logo=openstack&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Heat](https://img.shields.io/badge/Heat-IaC-6E7781?style=flat)
+
+**DevOps & Automation**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat&logo=argo&logoColor=white)
+
+**Monitoring & Observability**
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+
 
 ## Education
 
